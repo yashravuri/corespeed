@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "start": "deno run --allow-env --allow-read --allow-net --allow-run --allow-write --allow-sys src/index.ts",
+    "dev": "deno run --watch --allow-env --allow-read --allow-net --allow-run --allow-write --allow-sys src/index.ts"
+  },
+  "imports": {
+    "@corespeed/zypher": "jsr:@corespeed/zypher@0.5.1",
+    "rxjs-for-await": "npm:rxjs-for-await@^1.0.0",
+    "@std/dotenv": "jsr:@std/dotenv@0.225.3"
+  }
+}
